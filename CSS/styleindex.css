@@ -1,0 +1,280 @@
+/* HEADER */
+/* chia  bố cục header nằm ngang*/
+.contentHeader {
+    display: flex;
+}
+
+/* chia độ rộng cho từng ô div của header theo đề bài */
+.contentLogo {
+    width: 15%;
+}
+
+.contentMenu {
+    width: 45%;
+    margin-left: 15%;
+}
+
+.contentSearch {
+    width: 40%;
+}
+
+/* chỉnh độ rộng của ảnh */
+.contentLogo img {
+    width: 50%;
+    margin-left: 25%;
+}
+
+/* hiển thị menu nằm ngang, bỏ dấu . */
+.contentMenu ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 4%;
+}
+
+/* bỏ gạch chân trong menu */
+.contentMenu ul li a {
+    text-decoration: none;
+    color: #1faba0;
+    font-size: 20px;
+}
+
+/* chỉnh nút search màu đen chữ trắng */
+.contentSearch form button {
+    background-color: black;
+    color: white;
+}
+
+/* di chuyển form cho đúng vị trí */
+.contentSearch form {
+    margin-top: 4.5%;
+    margin-left: 50%;
+}
+
+/* FINISH HEADER */
+
+
+
+/* FIRST DETAIL */
+.detailFirst {
+    display: flex;
+}
+
+.detailFirst_left {
+    width: 60%;
+    margin-left: 3.5%;
+}
+
+.detailFirst_right {
+    width: 40%;
+    margin-left: 2%;
+    margin-top: -1%;
+}
+
+.detailFirst_left img {
+    width: 100%;
+    height: 508px;
+}
+
+
+.rightImg1 {
+    display: flex;
+    margin-bottom: 2%;
+}
+
+.rightImg1Info {
+    margin-left: 4%;
+    width: 60%;
+    margin-top: -16px;
+}
+
+.rightImg1 img {
+    width: 25%;
+    height: 100px;
+}
+
+.price {
+    color: orange;
+}
+
+/* FINISHED FIRST DETAIL */
+
+
+/* FOOTER */
+.footer {
+    background-color: #07a1c7;
+    color: white;
+}
+
+.info1 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.copyright {
+    text-align: center;
+    padding-bottom: 2%;
+    font-size: 14px;
+}
+
+.info1_contact {
+    margin-top: 1%;
+}
+
+/* FINISHED FOOTER */
+
+
+/* FEEDBACK */
+.contentFeedback {
+    display: flex;
+    justify-content: end;
+}
+
+
+.contentFeedback_details {
+    width: 25%;
+    /* text-align: center; */
+}
+
+.contentFeedback_details img {
+    border-radius: 123px;
+    margin-left: 25%;
+}
+
+.contentFeedback_details p img {
+    margin-left: 30%;
+}
+
+.contentFeedback_details h3 {
+    border-radius: 123px;
+    margin-left: 33%;
+}
+
+
+.center {
+    text-align: center;
+    width: 50%;
+    margin-left: 20%;
+}
+
+/* FINISHED FEEDBACK */
+
+.title {
+    color: #1faba0;
+    text-align: center;
+    margin-bottom: 2%;
+    margin-top: 2%;
+    font-size: 40px;
+}
+
+.title1 {
+    color: #1faba0;
+}
+
+
+/* HOTEL IN4 AND TOUR BOOKING */
+
+.hotel {
+    display: flex;
+}
+
+
+.hotel_left {
+    width: 55%;
+    margin-left: 3.5%;
+}
+
+
+.hotel_left img {
+    width: 100%;
+    height: 555px;
+}
+
+.hotel_right {
+    width: 40%;
+    margin-left: 2%;
+    background-color: #e8e4e3;
+    height: 555px;
+}
+
+
+.hotel_right_infor {
+    margin-bottom: 3%;
+}
+
+.title2 {
+    color: rgb(236, 164, 31);
+    text-align: center;
+    font-size: 40px;
+    margin-top: 2%;
+}
+
+
+.hotel_right_infor label {
+    margin-left: 2%;
+    font-size: 20px;
+}
+
+
+.tour {
+    margin-left: 136px;
+    padding-right: 30%;
+    height: 34px;
+}
+
+.number {
+    margin-left: 28px;
+    padding-right: 27%;
+    height: 32px;
+}
+
+.depart {
+    margin-left: 59px;
+    padding-right: 27%;
+    height: 32px;
+}
+
+.end {
+    margin-left: 101px;
+    padding-right: 27%;
+    height: 32px;
+}
+
+.name {
+    margin-left: 91px;
+    padding-right: 27%;
+    height: 32px;
+}
+
+.phone {
+    margin-left: 121px;
+    padding-right: 27%;
+    height: 32px;
+}
+
+.bookTour {
+    font-size: 20px;
+    margin-top: 6%;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #ea7a0c;
+    width: 17%;
+    height: 40px;
+    text-align: center;
+    padding-top: 1%;
+    padding-left: 2%;
+    padding-right: 2%;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+}
+
+.bookTour p {
+    margin-top: 3%;
+}
+
+.bookTour:hover {
+    background-color: orangered;
+}
+
+/* FINISHED HOTEL IN4 AND TOUR BOOKING */
